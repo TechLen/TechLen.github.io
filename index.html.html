@@ -1,0 +1,176 @@
+<style>
+.travel {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 23px;
+  font-style: initial;
+  font-display: swap;
+}
+
+.denotes {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 24px;
+}
+
+.full {
+  font-size: 20px;
+  margin: 18px; 
+  font-style: inherit;
+}
+
+.Email {
+  font-size: 20px;
+  font-style: inherit;
+  margin: 18px;
+}
+
+.Select-tour-package {
+  font-size: 20px;
+  font-style: inherit;
+  margin: 18px;
+}
+
+.Arrival {
+  font-size: 20px;
+  font-style: inherit;
+  margin: 18px;
+}
+
+.Number {
+  font-size: 20px;
+  font-style: inherit;
+  margin: 18px;
+}
+
+.Question {
+  font-size: 20px;
+  font-style: inherit;
+  margin: 15px;
+}
+
+.Boarding {
+  font-size: 18px;
+  font-style: inherit;
+  margin: 15px;
+}
+
+.Fooding {
+font-size: 18px;
+font-style: inherit;
+margin: 15px;
+}
+
+.Sight {
+  font-size: 18px;
+  font-style: inherit;
+  margin: 15px;
+
+}
+
+.Discount {
+  font-size: 20px;
+  font-style: inherit;
+  margin: 15px;
+}
+
+.Terms {
+  font-size: 20px;
+  font-style: inherit;
+  margin: 15px;
+}
+
+.Complete {
+  font-weight: bold;
+  margin: 20px;
+}
+</style>
+
+
+<p class="Travel">
+  Travel reservation form 
+</p>
+
+<p class="denotes">
+*denotes mandatory
+</p>
+
+<p class="Full">
+  Full name*: <br>
+  <input type="fullname" id="full-name" name="fullname" placeholder="FirstName LastName"> 
+</p>
+
+<p class="Email">
+  Email address*: <br>
+  <input type="email" id="email-address" name="email" placeholder="EMAIL_ADDRESS">
+</p>
+
+<p class="Select-tour-package">
+  Select Tour Package*: <br>
+  <label for="Select-tour-package"></label>
+<select name="destinations" id="destinations">
+    <option value="">--Preferred Destination--</option>
+    <option value="Goa">Goa</option>
+    <option value="Zanzibar">Zanzibar</option>
+    <option value="Santorini">Santorini</option>
+    <option value="Maldives">Maldives</option>
+    <option value="Cape Verde">Cape Verde</option>
+    <option value="Paris">Paris</option>
+    <option value="Seychelles">Seychelles</option>
+</select>
+</p>
+
+<p class="Arrival">
+  Arrival date*: <br>
+  <input type="date" id="start" name="start" placeholder="mm/dd/yyyy">
+</p>
+
+<p class="Number">
+  Number of persons*: <br>
+  <input type="number"  style="width: 150px; height: 30px;" id="quantity" name="quantity" min="1" max="6" size="100" placeholder="UNKNOWN TYPE">
+</p>
+
+<p class="Question">
+  What would you want avail?*
+</p>
+
+<p class="Boarding">
+  Boarding
+  <input type="radio" id="option1" name="choice" value="1">
+  </label><br>
+</p>
+
+<p class="Fooding">
+  Fooding
+  <label>
+    <input type="radio" id="option2" name="choice" value="1">
+  </label><br>
+</p>
+
+<p class="Sight">
+  Sight seeing
+  <input type="radio" id="option3" name="choice" value="1">
+</p>
+
+<p class="Discount">
+  Discount Coupon code: <br>
+  <input type="text" style="width: 150px; height: 30px;" id="quantity" name="coupon_code" min="1" max="6" size="100" placeholder="UNKNOWN TYPE">
+</p>
+
+<p class="Terms">
+Terms and conditions*
+</p>
+
+<label>
+<input type="radio" name="terms" value="agree"> I agree
+</label>
+
+<label>
+  <input type="radio" name="terms" value="disagree"> I disagree 
+</label>
+
+<br>
+
+<button class="Complete">
+  Complete reservation
+</button>
